@@ -36,7 +36,9 @@ O repositório público é a versão de portfólio, sem os dados da secretaria, 
 ## Sistemas no trabalho
 
 - **[HUB GTI](https://github.com/korejnsk1/hub-gti-portfolio)**: o projeto em destaque acima.
-- **SEJUSC RH** (repositório privado, sistema interno): sistema de gestão de RH, em que sou responsável pelo backend. Tem criptografia AES-256-GCM por campo e testes automatizados.<br>`Go` `MySQL` `Docker`
+- **[SEJUSC RH](https://github.com/korejnsk1/sejusc-rh-portfolio)**: gestão de pessoas da secretaria, com servidores, estagiários, folha de frequência em PDF e documentos gerados a partir de modelos do Word. Sou responsável pelo backend em Go: dados pessoais criptografados campo a campo (AES-256-GCM), busca por CPF sem expor o CPF (blind index), bloqueio de conta, auditoria e testes de integração no CI. O frontend em React é do [Ricardo Costa](https://github.com/astreuw).<br>`Go` `React` `MySQL` `Docker`
+
+  <a href="https://github.com/korejnsk1/sejusc-rh-portfolio"><img src="https://raw.githubusercontent.com/korejnsk1/sejusc-rh-portfolio/main/docs/screenshots/funcionarios.png" alt="SEJUSC RH" width="600"></a>
 
 ## Projetos abertos
 
