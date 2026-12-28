@@ -6,6 +6,23 @@ Desenvolvo sistemas em Go e Node.js e também cuido deles em produção: contain
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://linkedin.com/in/oliveiraguilherme03)
 
+## Em destaque: HUB GTI
+
+[![HUB GTI](https://raw.githubusercontent.com/korejnsk1/hub-gti-portfolio/main/docs/screenshots/painel.png)](https://github.com/korejnsk1/hub-gti-portfolio)
+
+**[HUB GTI](https://github.com/korejnsk1/hub-gti-portfolio)** é a central de suporte de TI que projetei e construí do zero para a SEJUSC. Está em produção desde junho de 2026 e, no primeiro mês, atendeu 230 usuários ativos e mais de 430 chamados.
+
+- **Chamados** em quadro kanban por núcleo, com aprovações do chefe do setor, pausas com motivo e conversa com o solicitante
+- **SLA em horas úteis**, contado só no expediente e fora dos feriados, com avisos antes de vencer e relatório de cumprimento
+- **Ordens de serviço**, inventário com tombo e termo eletrônico de entrega de equipamento
+- **Mapa da rede** integrado ao Zabbix (porta do switch de cada PC, alertas com MITRE ATT&CK) e gerenciamento do Active Directory por LDAPS
+- **Módulos para outros setores**, montados sem código: catálogo, formulário condicional e fluxo de status
+- **Bot do Discord**, Web Push e notificações em tempo real com Socket.io
+
+`React` `Node.js` `Prisma` `MySQL` `Socket.io` `Docker` · 320+ commits · 66 tabelas · 47 suítes de teste
+
+O repositório público é a versão de portfólio, sem os dados da secretaria, e já vem com dados de demonstração para rodar localmente.
+
 ## O que faço em produção
 
 | Área | Na prática |
@@ -18,10 +35,8 @@ Desenvolvo sistemas em Go e Node.js e também cuido deles em produção: contain
 
 ## Sistemas no trabalho
 
-Os repositórios são privados, por serem sistemas internos.
-
-- **HUB GTi**: helpdesk de TI que construí do zero, em produção desde junho de 2026. No primeiro mês, atendeu 230 usuários ativos e mais de 430 chamados.<br>`Node.js` `React` `MySQL` `Docker`
-- **SEJUSC RH**: sistema de gestão de RH, em que sou responsável pelo backend. Tem criptografia AES-256-GCM por campo e testes automatizados.<br>`Go` `MySQL` `Docker`
+- **[HUB GTI](https://github.com/korejnsk1/hub-gti-portfolio)**: o projeto em destaque acima.
+- **SEJUSC RH** (repositório privado, sistema interno): sistema de gestão de RH, em que sou responsável pelo backend. Tem criptografia AES-256-GCM por campo e testes automatizados.<br>`Go` `MySQL` `Docker`
 
 ## Projetos abertos
 
